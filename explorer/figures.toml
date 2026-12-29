@@ -1,0 +1,112 @@
+# Every headline figure, with the saved file and field it is read from. `expect` is the published value.
+# The app shows the stored one, and a test fails if they differ.
+
+tabs = ["Decision", "Interviews", "Scores", "Price", "Risks and pilot", "Evidence"]
+
+[groups]
+top = "Decision"
+price = "Price"
+other = "Interviews and risks"
+
+[[figure]]
+id = "passed"
+group = "top"
+label = "Ideas that passed"
+file = "reports/selection.json"
+fields = ["passed", "considered"]
+show = "{} of {}"
+expect = "4 of 6"
+note = "A four-check test. The scores and answers are my judgement."
+
+[[figure]]
+id = "questions"
+group = "top"
+label = "Interview questions"
+file = "reports/interviews.json"
+fields = ["asked"]
+expect = "70"
+note = "Six simulated sessions. The people and answers are fictional."
+
+[[figure]]
+id = "pilot-price"
+group = "top"
+label = "Pilot price, projected"
+file = "reports/prices.json"
+fields = ["properties/2/base/pilot"]
+fmt = "usd"
+expect = "$22,000"
+note = "Base case, two hotels. A projection, not a quote."
+
+[[figure]]
+id = "assistant-cost"
+group = "price"
+label = "Assistant: model cost for 1,000 questions"
+file = "reports/prices.json"
+fields = ["measured/assistant_per_1000"]
+fmt = "cents"
+expect = "$0.18"
+note = "Measured in a later stage. Not measured here."
+
+[[figure]]
+id = "agent-cost"
+group = "price"
+label = "Email agent: model cost for 1,000 emails"
+file = "reports/prices.json"
+fields = ["measured/agent_per_1000"]
+fmt = "cents"
+expect = "$1.24"
+note = "Measured in a later stage. Not measured here."
+
+[[figure]]
+id = "model-month"
+group = "price"
+label = "Model cost per month, two hotels, base case"
+file = "reports/prices.json"
+fields = ["properties/2/base/model"]
+fmt = "cents"
+expect = "$2.70"
+note = "Measured cost times an assumed number of questions and emails."
+
+[[figure]]
+id = "support-month"
+group = "price"
+label = "Support per month, two hotels, base case"
+file = "reports/prices.json"
+fields = ["properties/2/base/support"]
+fmt = "usd"
+expect = "$500"
+note = "Four assumed hours. This is what the price has to follow, not the model."
+
+[[figure]]
+id = "model-share"
+group = "price"
+label = "Model cost as a share of the running cost"
+file = "reports/prices.json"
+fields = ["properties/2/base/model_share"]
+expect = "0.5%"
+
+[[figure]]
+id = "property-month"
+group = "price"
+label = "Price per hotel per month, two hotels"
+file = "reports/prices.json"
+fields = ["properties/2/base/per_property_month"]
+fmt = "usd"
+expect = "$460"
+
+[[figure]]
+id = "property-month-100"
+group = "price"
+label = "Price per hotel per month, 100 hotels"
+file = "reports/prices.json"
+fields = ["properties/100/base/per_property_month"]
+fmt = "usd"
+expect = "$70"
+
+[[figure]]
+id = "risks"
+group = "other"
+label = "Risks written down, each with an owner"
+file = "reports/pilot.json"
+fields = ["risk_count"]
+expect = "13"

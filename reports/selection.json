@@ -1,0 +1,168 @@
+{
+ "label": "judgement: my scores after the simulated sessions, not measurements",
+ "considered": 6,
+ "passed": 4,
+ "not_yet": [
+  "Guest activities concierge (QR code in the room)"
+ ],
+ "failed": [
+  "Automatic refunds and upgrades decided by AI"
+ ],
+ "use_cases": [
+  {
+   "id": "A",
+   "name": "Policy knowledge assistant for front-desk staff",
+   "scores": {
+    "Value": 4,
+    "Feasibility": 5,
+    "Risk (5 = low)": 4,
+    "Data readiness": 4
+   },
+   "total": 17,
+   "checks": {
+    "Someone has felt the problem": "Yes: front-desk lead, 4-minute radio call",
+    "Someone would pay": "Yes: GM owns the pilot budget",
+    "V1 buildable in a week": "Yes",
+    "First customer known": "Yes: Mountain Lodge front desk"
+   },
+   "result": "Pass"
+  },
+  {
+   "id": "B",
+   "name": "Guest email agent: drafts replies, staff approve",
+   "scores": {
+    "Value": 5,
+    "Feasibility": 4,
+    "Risk (5 = low)": 3,
+    "Data readiness": 4
+   },
+   "total": 16,
+   "checks": {
+    "Someone has felt the problem": "Yes: 6–8 min per email, promises made to calm guests",
+    "Someone would pay": "Yes: same budget",
+    "V1 buildable in a week": "Yes, reusing A for policy",
+    "First customer known": "Yes: reservations team"
+   },
+   "result": "Pass"
+  },
+  {
+   "id": "C",
+   "name": "Guest activities concierge (QR code in the room)",
+   "scores": {
+    "Value": 4,
+    "Feasibility": 3,
+    "Risk (5 = low)": 3,
+    "Data readiness": 2
+   },
+   "total": 12,
+   "checks": {
+    "Someone has felt the problem": "Yes: walk-ups turned away",
+    "Someone would pay": "Probably: activities budget, not confirmed",
+    "V1 buildable in a week": "No: activity data needs cleaning first",
+    "First customer known": "Not yet: no property has agreed to a guest pilot"
+   },
+   "result": "Not yet"
+  },
+  {
+   "id": "D",
+   "name": "Hotel tools for any AI client, with roles and audit (MCP)",
+   "scores": {
+    "Value": 3,
+    "Feasibility": 4,
+    "Risk (5 = low)": 4,
+    "Data readiness": 3
+   },
+   "total": 14,
+   "checks": {
+    "Someone has felt the problem": "Yes: IT's worry about tricked AI",
+    "Someone would pay": "Indirectly: needed for roll-out",
+    "V1 buildable in a week": "Yes",
+    "First customer known": "Yes: IT/security"
+   },
+   "result": "Pass (as an enabler)"
+  },
+  {
+   "id": "E",
+   "name": "Revenue questions in plain English + daily anomaly alert",
+   "scores": {
+    "Value": 4,
+    "Feasibility": 3,
+    "Risk (5 = low)": 3,
+    "Data readiness": 3
+   },
+   "total": 13,
+   "checks": {
+    "Someone has felt the problem": "Yes: half a day per custom question; a rate error missed for a week",
+    "Someone would pay": "Yes: revenue manager",
+    "V1 buildable in a week": "Yes, on a synthetic copy",
+    "First customer known": "Yes: revenue manager"
+   },
+   "result": "Pass"
+  },
+  {
+   "id": "F",
+   "name": "Automatic refunds and upgrades decided by AI",
+   "scores": {
+    "Value": 3,
+    "Feasibility": 3,
+    "Risk (5 = low)": 1,
+    "Data readiness": 2
+   },
+   "total": 9,
+   "checks": {
+    "Someone has felt the problem": "Yes",
+    "Someone would pay": "No: GM would switch it off",
+    "V1 buildable in a week": "Technically",
+    "First customer known": "No"
+   },
+   "result": "Fail"
+  }
+ ],
+ "order": [
+  {
+   "Stage": "0",
+   "What": "Discovery & scoping (this pack)",
+   "Why it comes here": "Agree the problem, the data and what \"working\" means before writing code."
+  },
+  {
+   "Stage": "1",
+   "What": "Knowledge assistant (A)",
+   "Why it comes here": "Lowest risk, highest feasibility. Builds the retrieval and citation layer everything else reuses."
+  },
+  {
+   "Stage": "2",
+   "What": "Guest email agent (B)",
+   "Why it comes here": "Highest value, but only safe once policy answers are trusted. Uses stage 1 as a tool."
+  },
+  {
+   "Stage": "3",
+   "What": "Eval harness",
+   "Why it comes here": "Two LLM features now exist. One harness with regression gates stops a fix in one from breaking the other."
+  },
+  {
+   "Stage": "4",
+   "What": "Production",
+   "Why it comes here": "Fixes found by the evals, redacted persistent logs, staff role, budgets, kill switch, monitoring."
+  },
+  {
+   "Stage": "5",
+   "What": "Handoff",
+   "Why it comes here": "Runbooks, SLOs and guides so the client can own it without me."
+  },
+  {
+   "Stage": "6",
+   "What": "Activities concierge (C)",
+   "Why it comes here": "First guest-facing system. Waits until the data is clean and staff trust the staff-facing tools. Not built yet."
+  },
+  {
+   "Stage": "7",
+   "What": "MCP tools + RBAC (D)",
+   "Why it comes here": "Before more tools and clients connect, put roles, limits and audit in one place."
+  },
+  {
+   "Stage": "8",
+   "What": "Ops analytics (E)",
+   "Why it comes here": "Read-only data access is safer once roles and audit exist (stage 7)."
+  }
+ ]
+}

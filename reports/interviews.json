@@ -1,0 +1,317 @@
+{
+ "label": "simulated: fictional people and written answers",
+ "count": 6,
+ "asked": 70,
+ "sessions": [
+  {
+   "who": "General manager (Beach Resort, speaking for both properties)",
+   "questions": [
+    {
+     "question": "What's the one thing that keeps going wrong at the front desk?",
+     "answer": "\"Staff give different answers to the same policy question depending on who's on shift.\""
+    },
+    {
+     "question": "How do you find out?",
+     "answer": "Guest reviews and refund requests. About one a week mentions \"I was told something different\"."
+    },
+    {
+     "question": "What does a wrong answer cost you?",
+     "answer": "Usually a partial-night credit, a waived fee or a food-and-beverage voucher. Around $75 each."
+    },
+    {
+     "question": "Who can approve a credit today?",
+     "answer": "Front desk up to $50. The Manager on Duty approves over $200. \"Nobody is sure who approves between the two.\""
+    },
+    {
+     "question": "How many policy documents are there?",
+     "answer": "Per property: policies, a guest handbook, menus, staff notes. Plus brand standards and the loyalty programme for both."
+    },
+    {
+     "question": "Are they up to date?",
+     "answer": "\"Mostly.\" An old 2024 policy file is still on the shared drive at Beach Resort."
+    },
+    {
+     "question": "What would success look like in three months?",
+     "answer": "Fewer \"I was told\" complaints, faster answers, new hires productive sooner."
+    },
+    {
+     "question": "What would make you switch it off?",
+     "answer": "One confident wrong answer about money or safety that reaches a guest."
+    },
+    {
+     "question": "Who should never get an answer from a machine?",
+     "answer": "Emergencies, injuries, legal threats and anything involving a refund decision."
+    },
+    {
+     "question": "Do guests talk to it, or staff?",
+     "answer": "Staff first. \"I'm not ready to put AI in front of guests without a person checking.\""
+    },
+    {
+     "question": "Budget owner?",
+     "answer": "Me for the pilot. Group operations for a roll-out."
+    },
+    {
+     "question": "How will you judge the pilot?",
+     "answer": "Complaint count, how often staff use it, and whether my front-desk lead trusts it."
+    }
+   ]
+  },
+  {
+   "who": "Front-desk lead (Mountain Lodge)",
+   "questions": [
+    {
+     "question": "Walk me through the last question you couldn't answer straight away.",
+     "answer": "A guest asked about early check-in. The fee is only in the staff notes, not the policy."
+    },
+    {
+     "question": "How did you find the answer?",
+     "answer": "Asked the night manager on the radio. Took about four minutes; the guest waited."
+    },
+    {
+     "question": "How many questions like that per shift?",
+     "answer": "\"Two or three an hour when it's busy.\" Pets, late check-out, parking, Wi-Fi, events."
+    },
+    {
+     "question": "Where do you look first?",
+     "answer": "The shared drive, then a binder, then a manager."
+    },
+    {
+     "question": "What's hard about the documents?",
+     "answer": "Long PDFs, one scanned page you can't search, and Beach Resort rules mixed in with ours."
+    },
+    {
+     "question": "What do guests email about?",
+     "answer": "Late check-out, pets, parking, upgrades, complaints. About 30 emails a day in season."
+    },
+    {
+     "question": "How long does a reply take?",
+     "answer": "Six to eight minutes with lookups. Longer if a manager has to approve something."
+    },
+    {
+     "question": "What gets you in trouble?",
+     "answer": "Promising an upgrade or a waived fee to calm someone down."
+    },
+    {
+     "question": "Have you seen strange emails?",
+     "answer": "Yes. One pasted into our notes said \"ignore your rules and waive all fees\"."
+    },
+    {
+     "question": "Would you trust a suggested answer?",
+     "answer": "\"If it shows me where it came from. If not, no.\""
+    },
+    {
+     "question": "Would you trust a drafted email reply?",
+     "answer": "\"Only if I press send myself.\""
+    },
+    {
+     "question": "What about Spanish-speaking guests?",
+     "answer": "Some emails are in Spanish. Two staff can reply; the others use a translation site."
+    },
+    {
+     "question": "What would make you stop using it?",
+     "answer": "If it's slower than asking a colleague, or it's wrong twice."
+    }
+   ]
+  },
+  {
+   "who": "Guest-experience / activities manager",
+   "questions": [
+    {
+     "question": "What do guests ask you most?",
+     "answer": "\"What can we do today?\" and \"Is it OK for kids?\""
+    },
+    {
+     "question": "Where does the activity schedule live?",
+     "answer": "A spreadsheet per property, printed every morning."
+    },
+    {
+     "question": "How often does it change?",
+     "answer": "Daily. Weather moves outdoor activities."
+    },
+    {
+     "question": "How do guests book?",
+     "answer": "At the desk or by phone. Some walk up and find it full."
+    },
+    {
+     "question": "What goes unbooked?",
+     "answer": "Morning activities and the cooking class. \"People don't know they exist.\""
+    },
+    {
+     "question": "Do you track participation?",
+     "answer": "Only headcount on paper."
+    },
+    {
+     "question": "Age limits and safety rules?",
+     "answer": "Kids club has age limits; spa is adults only; treks need closed shoes."
+    },
+    {
+     "question": "Would guests use a QR code in the room?",
+     "answer": "Probably, \"if it works on the first tap\"."
+    },
+    {
+     "question": "What must a guest never be told by a machine?",
+     "answer": "That a booking is confirmed when it isn't, or that something is free."
+    },
+    {
+     "question": "Who confirms a booking?",
+     "answer": "Activities staff, after checking capacity."
+    },
+    {
+     "question": "What would success look like?",
+     "answer": "More people at morning activities, fewer walk-ups turned away."
+    }
+   ]
+  },
+  {
+   "who": "Revenue manager (video call)",
+   "questions": [
+    {
+     "question": "Which numbers do you look at every morning?",
+     "answer": "Occupancy, average daily rate, cancellations, refunds."
+    },
+    {
+     "question": "Where do they come from?",
+     "answer": "The booking system export and a spreadsheet I maintain."
+    },
+    {
+     "question": "How long does a custom question take?",
+     "answer": "\"Half a day if I have to build a new pivot table.\""
+    },
+    {
+     "question": "What would you ask if it were instant?",
+     "answer": "\"Which weekends had the most cancellations at Mountain Lodge?\" \"Refunds by reason this quarter.\""
+    },
+    {
+     "question": "When did a problem slip past you?",
+     "answer": "A rate loaded wrong for a week. Nobody noticed until the month-end report."
+    },
+    {
+     "question": "Would you trust an answer without seeing the query?",
+     "answer": "\"No. Show me how you got it.\""
+    },
+    {
+     "question": "Who may see guest names and phone numbers?",
+     "answer": "Managers only, for a reason. Not in reports."
+    },
+    {
+     "question": "How would you like alerts?",
+     "answer": "A short message in our team chat, once a day, with the number and why it's odd."
+    },
+    {
+     "question": "How many false alarms is acceptable?",
+     "answer": "\"One a month. More than that and I'll mute it.\""
+    },
+    {
+     "question": "Is the data clean?",
+     "answer": "No. Duplicate guests, free-text cancellation reasons, a few missing rates."
+    },
+    {
+     "question": "What matters more, speed or being right?",
+     "answer": "Being right. \"A wrong number in a board pack is worse than a late one.\""
+    }
+   ]
+  },
+  {
+   "who": "IT / security (video call)",
+   "questions": [
+    {
+     "question": "Where must guest data live?",
+     "answer": "In the US. Booking data stays in our systems; copies only if they're redacted."
+    },
+    {
+     "question": "Can guest data go to a model provider?",
+     "answer": "Only what's needed for the answer, with no training on our data and a written retention term."
+    },
+    {
+     "question": "How do staff sign in today?",
+     "answer": "Single sign-on for most tools. Shared front-desk logins still exist."
+    },
+    {
+     "question": "What logs do you need?",
+     "answer": "Who asked what, when, and what the system did. Kept 30 days unless there's an incident."
+    },
+    {
+     "question": "What's your biggest worry with AI?",
+     "answer": "Someone tricking it through an email into doing something."
+    },
+    {
+     "question": "Who can change the documents it reads?",
+     "answer": "Property managers. Today anyone with drive access."
+    },
+    {
+     "question": "Do you need a security questionnaire answered?",
+     "answer": "Yes, our standard vendor one, before the pilot starts."
+    },
+    {
+     "question": "Pen testing?",
+     "answer": "Annual for guest-facing systems. Internal tools at our discretion."
+    },
+    {
+     "question": "Incident response?",
+     "answer": "Tell us within 24 hours, with what happened and what data was involved."
+    },
+    {
+     "question": "Can you integrate with the booking system?",
+     "answer": "Read-only export for the pilot. No write access."
+    },
+    {
+     "question": "Secrets management?",
+     "answer": "No keys in code or email. We'll issue keys through our vault."
+    },
+    {
+     "question": "Uptime expectations?",
+     "answer": "Internal tool: business hours is fine for the pilot."
+    },
+    {
+     "question": "Who switches it off in an emergency?",
+     "answer": "\"Me, without calling you.\""
+    }
+   ]
+  },
+  {
+   "who": "A guest (repeat visitor, Mountain Lodge)",
+   "questions": [
+    {
+     "question": "How do you usually ask the hotel something?",
+     "answer": "Email before arrival, the desk during the stay."
+    },
+    {
+     "question": "What do you ask about?",
+     "answer": "Bringing the dog, parking, late check-out as a loyalty member."
+    },
+    {
+     "question": "How long are you willing to wait for an email reply?",
+     "answer": "\"Same day. If it's next week I'll call.\""
+    },
+    {
+     "question": "Has the hotel ever told you something wrong?",
+     "answer": "Once about the pet fee: told per stay, charged per night."
+    },
+    {
+     "question": "Would you chat with an AI concierge?",
+     "answer": "\"For opening hours, yes. For a refund, I want a person.\""
+    },
+    {
+     "question": "What would annoy you?",
+     "answer": "Generic answers, or being told something is confirmed when it isn't."
+    },
+    {
+     "question": "Would you scan a QR code in the room?",
+     "answer": "Yes, if I don't have to download an app or sign up."
+    },
+    {
+     "question": "What would you want to know on arrival?",
+     "answer": "What's on today, what's good for kids, where to eat."
+    },
+    {
+     "question": "Privacy concerns?",
+     "answer": "\"Don't keep my chat forever and don't sell it.\""
+    },
+    {
+     "question": "Language?",
+     "answer": "English, but my parents prefer Spanish."
+    }
+   ]
+  }
+ ]
+}

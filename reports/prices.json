@@ -1,0 +1,142 @@
+{
+ "label": "projection: stated assumptions, not results",
+ "measured": {
+  "label": "measured: release runs on synthetic data, saved in the eval-harness repository",
+  "assistant_per_1000": 0.18,
+  "agent_per_1000": 1.24
+ },
+ "inputs": [
+  {
+   "Input": "Knowledge Assistant model cost",
+   "Value": "$0.18 per 1,000 questions",
+   "Source": "Measured: release run, v1.6.0, live keyword-only, 3 runs (report)"
+  },
+  {
+   "Input": "Guest Request Agent model cost",
+   "Value": "$1.24 per 1,000 emails",
+   "Source": "Measured: release run, v1.1.0, 3 runs (report)"
+  },
+  {
+   "Input": "Questions per property per day",
+   "Value": "40",
+   "Source": "Assumption, same as the stage 1 business case"
+  },
+  {
+   "Input": "Emails per property per day",
+   "Value": "30",
+   "Source": "Assumption, same as the stage 2 business case"
+  },
+  {
+   "Input": "Hosting",
+   "Value": "$50 / month",
+   "Source": "Assumption: two small always-on containers (the demo runs on free hosting)"
+  },
+  {
+   "Input": "Database",
+   "Value": "$19 / month",
+   "Source": "Assumption: managed Postgres for the redacted request log"
+  },
+  {
+   "Input": "Monitoring",
+   "Value": "$26 / month",
+   "Source": "Assumption: error tracking and uptime checks on paid starter tiers"
+  },
+  {
+   "Input": "Support",
+   "Value": "4 hours / month",
+   "Source": "Assumption: eval re-runs, document updates, one review call"
+  },
+  {
+   "Input": "Engineering rate",
+   "Value": "$125 / hour",
+   "Source": "Assumption"
+  },
+  {
+   "Input": "Build",
+   "Value": "160 hours",
+   "Source": "Assumption: stages 1–5 at the depth of the published repos"
+  },
+  {
+   "Input": "Target margin",
+   "Value": "35%",
+   "Source": "Assumption"
+  },
+  {
+   "Input": "Group licence discount",
+   "Value": "20%",
+   "Source": "Assumption"
+  }
+ ],
+ "properties": {
+  "2": {
+   "pessimistic": {
+    "model": 5.399040000000001,
+    "infra": 95.0,
+    "support": 1000.0,
+    "run": 1100.39904,
+    "build": 30000.0,
+    "pilot": 33500,
+    "per_property_month": 850,
+    "group_year": 17000,
+    "model_share": "0.5%"
+   },
+   "base": {
+    "model": 2.6995200000000006,
+    "infra": 95.0,
+    "support": 500.0,
+    "run": 597.69952,
+    "build": 20000.0,
+    "pilot": 22000,
+    "per_property_month": 460,
+    "group_year": 9000,
+    "model_share": "0.5%"
+   },
+   "optimistic": {
+    "model": 1.3497600000000003,
+    "infra": 95.0,
+    "support": 250.0,
+    "run": 346.34976,
+    "build": 15000.0,
+    "pilot": 16500,
+    "per_property_month": 270,
+    "group_year": 6000,
+    "model_share": "0.4%"
+   }
+  },
+  "100": {
+   "pessimistic": {
+    "model": 269.95200000000006,
+    "infra": 585.0,
+    "support": 4062.5,
+    "run": 4917.452,
+    "build": 30000.0,
+    "pilot": 45000,
+    "per_property_month": 80,
+    "group_year": 77000,
+    "model_share": "5.5%"
+   },
+   "base": {
+    "model": 134.97600000000003,
+    "infra": 585.0,
+    "support": 3562.5,
+    "run": 4282.476,
+    "build": 20000.0,
+    "pilot": 33000,
+    "per_property_month": 70,
+    "group_year": 68000,
+    "model_share": "3.2%"
+   },
+   "optimistic": {
+    "model": 67.48800000000001,
+    "infra": 585.0,
+    "support": 3312.5,
+    "run": 3964.9880000000003,
+    "build": 15000.0,
+    "pilot": 27000,
+    "per_property_month": 70,
+    "group_year": 68000,
+    "model_share": "1.7%"
+   }
+  }
+ }
+}

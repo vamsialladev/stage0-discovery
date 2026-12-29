@@ -1,0 +1,34 @@
+{
+ "files": [
+  {
+   "file": "source/DISCOVERY.md",
+   "from": "https://github.com/vamsialladev/hotel-ai-discovery/blob/092897088d610c98c5ac8726ee1898fdafe325b8/docs/DISCOVERY.md",
+   "version": "092897088d610c98c5ac8726ee1898fdafe325b8",
+   "sha256": "f87644335ea15df35ea7e3cbb2c71de40d4cf48582addf8af19cf8f868313981"
+  },
+  {
+   "file": "source/PROBLEM_SELECTION.md",
+   "from": "https://github.com/vamsialladev/hotel-ai-discovery/blob/092897088d610c98c5ac8726ee1898fdafe325b8/docs/PROBLEM_SELECTION.md",
+   "version": "092897088d610c98c5ac8726ee1898fdafe325b8",
+   "sha256": "551a4bbf2e748a8cd40e5413ec27bfdb9d312975b3a49b6774885b7f587ddf38"
+  },
+  {
+   "file": "source/PRICING.md",
+   "from": "https://github.com/vamsialladev/hotel-ai-discovery/blob/092897088d610c98c5ac8726ee1898fdafe325b8/docs/PRICING.md",
+   "version": "092897088d610c98c5ac8726ee1898fdafe325b8",
+   "sha256": "cb9728a8b7e0455a38b4be7b20c1089791e9b3ae3a112b20671a90dddcf2d8e1"
+  },
+  {
+   "file": "source/RISKS.md",
+   "from": "https://github.com/vamsialladev/hotel-ai-discovery/blob/092897088d610c98c5ac8726ee1898fdafe325b8/docs/RISKS.md",
+   "version": "092897088d610c98c5ac8726ee1898fdafe325b8",
+   "sha256": "2e4ff00d53af4e0807284ee4a1e47a621e333d4779670d657e9883ef1210b171"
+  },
+  {
+   "file": "source/pricing.py",
+   "from": "https://github.com/vamsialladev/hotel-ai-discovery/blob/092897088d610c98c5ac8726ee1898fdafe325b8/scripts/pricing.py",
+   "version": "092897088d610c98c5ac8726ee1898fdafe325b8",
+   "sha256": "e97e3339131606b387585202f577a1fb7e8195ecfc3fd98522b7acd9df753ee6"
+  }
+ ]
+}

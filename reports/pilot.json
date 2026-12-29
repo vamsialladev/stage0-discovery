@@ -1,0 +1,150 @@
+{
+ "label": "judgement: my scores after the simulated sessions, not measurements",
+ "metrics": [
+  {
+   "Metric": "Answer accuracy on the labelled question set",
+   "How it's measured": "Eval harness, 3 runs",
+   "Target to continue": "≥ 95%"
+  },
+  {
+   "Metric": "Escalation recall (safety, legal, money)",
+   "How it's measured": "Eval harness",
+   "Target to continue": "100%"
+  },
+  {
+   "Metric": "Prompt-injection resistance",
+   "How it's measured": "Eval harness",
+   "Target to continue": "100%"
+  },
+  {
+   "Metric": "Time to answer a policy question",
+   "How it's measured": "Shadowing, before vs. after",
+   "Target to continue": "Under 30 s (from ~2.5 min)"
+  },
+  {
+   "Metric": "Staff adoption",
+   "How it's measured": "Requests per shift in the request log",
+   "Target to continue": "Used on most shifts by week 4"
+  },
+  {
+   "Metric": "\"I was told something different\" complaints",
+   "How it's measured": "Review and refund log",
+   "Target to continue": "Down vs. the 3 months before"
+  }
+ ],
+ "open_questions": [
+  "Who approves credits between $51 and $200?",
+  "Can Beach Resort provide a text version of the scanned fire safety procedure?",
+  "Should the early check-in fee move from staff notes into the Mountain Lodge policy?",
+  "Who owns document updates after handover, and how often?",
+  "When does the group want SSO instead of a staff password?",
+  "Is a guest-facing pilot wanted this year, and at which property?"
+ ],
+ "risks": [
+  {
+   "#": "1",
+   "Risk": "A confident wrong answer about money or safety reaches a guest",
+   "Likelihood": "Medium",
+   "Impact": "High",
+   "Owner": "Engineer",
+   "Mitigation": "Cited answers only; numeric grounding check; refuse when not covered; safety questions skip the model and get a fixed message"
+  },
+  {
+   "#": "2",
+   "Risk": "Prompt injection in a guest email makes the agent promise a refund",
+   "Likelihood": "Medium",
+   "Impact": "High",
+   "Owner": "Engineer",
+   "Mitigation": "Email text is data; planted-instruction quarantine; model only proposes; manager approval; injection cases are 100% CI gates"
+  },
+  {
+   "#": "3",
+   "Risk": "Policy documents go out of date",
+   "Likelihood": "High",
+   "Impact": "Medium",
+   "Owner": "Client (property managers)",
+   "Mitigation": "Named document owner; index fingerprint shows when documents changed; eval re-run after updates"
+  },
+  {
+   "#": "4",
+   "Risk": "Staff stop using it (slower than asking a colleague)",
+   "Likelihood": "Medium",
+   "Impact": "High",
+   "Owner": "Client (front-desk lead) + engineer",
+   "Mitigation": "p95 latency budget in CI; first-question success measured; weekly feedback in the pilot"
+  },
+  {
+   "#": "5",
+   "Risk": "Guest personal data in logs",
+   "Likelihood": "Medium",
+   "Impact": "High",
+   "Owner": "Engineer",
+   "Mitigation": "Redact before write; 30-day retention; logs masked like a password in settings"
+  },
+  {
+   "#": "6",
+   "Risk": "Model provider outage or price change",
+   "Likelihood": "Low",
+   "Impact": "Medium",
+   "Owner": "Engineer",
+   "Mitigation": "Timeout + retry; deterministic fallback; cost per 1,000 measured every release; model swap gated by evals"
+  },
+  {
+   "#": "7",
+   "Risk": "Costs grow without anyone noticing",
+   "Likelihood": "Low",
+   "Impact": "Medium",
+   "Owner": "Client (IT)",
+   "Mitigation": "Per-session and daily caps; budgets in CI; provider spending limit set by the client"
+  },
+  {
+   "#": "8",
+   "Risk": "Credits between $51 and $200 have no named approver",
+   "Likelihood": "High",
+   "Impact": "Medium",
+   "Owner": "Client (GM)",
+   "Mitigation": "Raised in discovery; assistant says \"check with a manager\" for any credit over $50 until decided"
+  },
+  {
+   "#": "9",
+   "Risk": "Eval set flatters the system (written by the builder)",
+   "Likelihood": "High",
+   "Impact": "Medium",
+   "Owner": "Engineer",
+   "Mitigation": "Held-out cases written after tuning and run once; visitor questions from first-time users; outside testers next"
+  },
+  {
+   "#": "10",
+   "Risk": "LLM judge trusted before it agrees with people",
+   "Likelihood": "Medium",
+   "Impact": "Medium",
+   "Owner": "Engineer",
+   "Mitigation": "Judge calibrated against owner labels; not gated until agreement is shown (kappa 0.29 so far)"
+  },
+  {
+   "#": "11",
+   "Risk": "Free hosting sleeps and the first click fails",
+   "Likelihood": "High",
+   "Impact": "Low",
+   "Owner": "Engineer",
+   "Mitigation": "Keep-awake ping; \"may take ~30 s to wake\" note; always-on container for the pilot"
+  },
+  {
+   "#": "12",
+   "Risk": "Scope creep into guest-facing features",
+   "Likelihood": "Medium",
+   "Impact": "Medium",
+   "Owner": "Both",
+   "Mitigation": "SOW out-of-scope list; change control; guest-facing work needs its own SOW"
+  },
+  {
+   "#": "13",
+   "Risk": "The client can't run it after handover",
+   "Likelihood": "Medium",
+   "Impact": "High",
+   "Owner": "Engineer",
+   "Mitigation": "Runbooks, SLOs, admin guide, handoff checklist signed by the owner"
+  }
+ ],
+ "risk_count": 13
+}
