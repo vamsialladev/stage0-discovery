@@ -9,7 +9,7 @@ interviews and the price model.**
 **Demo video:** [a walk through the discovery documents](https://vamsialla.com/projects/hotel-ai-discovery.html#demo) (AI-narrated). It
 was made before this page, so it does not show it.
 
-**Live app:** not online yet.
+**Live app:** [Discovery Explorer](https://stage0-discovery-explorer.streamlit.app/) (free hosting: may take about 30 seconds to wake). It is read-only and calls no model.
 
 ## At a glance
 
